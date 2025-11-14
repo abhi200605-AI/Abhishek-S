@@ -1,0 +1,5 @@
+{
+  "name": " Gemini AI Data Dashboard",
+  "description": "An interactive dashboard that uses Gemini to analyze uploaded data files and generate key metrics, insights, and visualizations.",
+  "requestFramePermissions": []
+}
